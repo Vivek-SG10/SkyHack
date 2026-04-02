@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Data & Models (Keep trained models, ignore raw images)
+data/
+*.log
+test_output.txt
+
+# Environment
+venv/
+.env
+
+# Large OS files
+.DS_Store
+Thumbs.db
